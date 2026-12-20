@@ -136,6 +136,10 @@ sales-data-engineering/
 ├── .gitignore
 └── README.md
 ```
+## Architecture
+
+![Sales Data Engineering Architecture](images/architecture.png)
+
 
 ## How to Run
 
